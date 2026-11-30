@@ -11,17 +11,50 @@ Node.js + TypeScript + Express backend with PostgreSQL (Drizzle), Better Auth, a
 ```bash
 cp .env.example .env
 # Set DATABASE_URL, BETTER_AUTH_SECRET (min 32 chars), BETTER_AUTH_URL
+# Include frontend origin in CORS_ORIGINS (e.g. http://localhost:3001)
 
 npm install
+# Start Postgres (Docker) then sync schema:
+docker compose up -d   # or: npm run db:up
+npm run db:push        # applies Drizzle schema to the database
+# Alternatively use versioned migrations:
 npm run db:migrate
 npm run dev
 ```
 
-Create the first admin:
+### Frontend (Next.js)
+
+The web app lives in `frontend/` (port **3001**). See [frontend/README.md](./frontend/README.md).
+
+```bash
+cd frontend
+cp .env.example .env.local
+npm install
+npm run dev
+```
+
+Seed **two dev admins** (idempotent — safe to re-run):
+
+```bash
+npm run db:seed
+```
+
+Default logins (override via `SEED_ADMIN1_*` / `SEED_ADMIN2_*` in `.env`):
+
+| Email | Password | Role |
+|-------|----------|------|
+| `admin@school.local` | `Admin@123456` | admin |
+| `admin2@school.local` | `Admin2@123456` | admin |
+
+Or create a single admin with the Better Auth CLI:
 
 ```bash
 npx auth@latest create-admin --email admin@school.local --password "YourSecurePass123" --name "Admin" --role admin
 ```
+
+### Student login (not seeded)
+
+Admins register students through the API/UI workflow: **inquiry → registration (approved) → admission → `POST /api/students/:id/portal-access`**. Only then can the student use **Student** portal sign-in.
 
 ---
 
@@ -113,7 +146,7 @@ Handled by Better Auth (not custom controllers). Mount path: `/api/auth/*splat`.
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
 | `GET` | `/api/auth/ok` | No | Auth server health |
-| `POST` | `/api/auth/sign-up/email` | **Disabled** | Public student sign-up is turned off |
+| `POST` | `/api/auth/sign-up/email` | When `AUTH_ALLOW_PUBLIC_SIGNUP=true` | Email sign-up (disabled by default) |
 | `POST` | `/api/auth/sign-in/email` | No | Login with email + password |
 | `POST` | `/api/auth/sign-out` | Session | Logout |
 | `GET` | `/api/auth/get-session` | Session | Current session |
@@ -622,7 +655,20 @@ Receipts are created automatically when a collection is posted (`receiptNumber` 
 
 **Alert types:** `due_reminder` | `overdue` | `payment_received` | `custom`  
 **Severity:** `info` | `warning` | `critical`  
-**Status:** `unread` | `read` | `dismissed`
+**Status:** `unread` | `read` | `dismissed`  
+**SMS (`smsStatus` on each alert):** `pending` | `sent` | `failed` | `skipped`
+
+When `MSG91_ENABLED=true`, creating an alert also sends SMS to `students.phone` via [MSG91 Flow API](https://docs.msg91.com/sms). Configure `.env` (`MSG91_AUTH_KEY`, `MSG91_SENDER_ID`, flow IDs). Map template variables in your MSG91 flow:
+
+| API variable | Content |
+|--------------|---------|
+| `VAR1` | Student full name |
+| `VAR2` | Alert title |
+| `VAR3` | Alert message (max ~480 chars) |
+
+Flow IDs: `MSG91_FLOW_ID_DUE_REMINDER`, `MSG91_FLOW_ID_OVERDUE`, `MSG91_FLOW_ID_PAYMENT`, optional `MSG91_FLOW_ID_CUSTOM`.
+
+Generate endpoints return `smsSent` count when applicable.
 
 **Manual alert body**
 
@@ -633,7 +679,8 @@ Receipts are created automatically when a collection is posted (`receiptNumber` 
   "alertType": "custom",
   "severity": "warning",
   "title": "Fee counter open",
-  "message": "Please visit the school office before 15th."
+  "message": "Please visit the school office before 15th.",
+  "sendSms": true
 }
 ```
 
@@ -673,6 +720,7 @@ See `.env.example`:
 - `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`
 - `CORS_ORIGINS` — comma-separated frontend origins (credentials enabled)
 - `UPLOAD_DIR` — default `uploads`
+- `MSG91_*` — SMS for fee alerts (see `.env.example`)
 
 ---
 

@@ -1,4 +1,4 @@
-import { and, count, desc, eq } from "drizzle-orm";
+import { and, count, desc, eq, getTableColumns } from "drizzle-orm";
 import type { Request, Response } from "express";
 import { db } from "../db/index.js";
 import {
@@ -15,7 +15,7 @@ import { ApiError } from "../utils/api-error.js";
 import { computeDueStatus, outstandingPaise } from "../utils/fees.js";
 import { createDocumentNumber } from "../utils/document-number.js";
 import { createId } from "../utils/ids.js";
-import { getParamId } from "../utils/request.js";
+import { getParamId, getValidatedQuery } from "../utils/request.js";
 
 type AuthUser = { id: string };
 
@@ -29,13 +29,13 @@ async function assertStudentExists(studentId: string) {
 }
 
 export const listFeeDues = asyncHandler(async (req: Request, res: Response) => {
-  const query = req.query as unknown as {
+  const query = getValidatedQuery<{
     page: number;
     limit: number;
     studentId?: string;
     status?: "pending" | "partial" | "paid" | "overdue" | "waived";
     academicYear?: string;
-  };
+  }>(req);
 
   const scopedStudentId = await resolveScopedStudentId(req, query.studentId);
 
@@ -59,8 +59,16 @@ export const listFeeDues = asyncHandler(async (req: Request, res: Response) => {
     .where(where);
 
   const rows = await db
-    .select()
+    .select({
+      ...getTableColumns(studentFeeDues),
+      studentFirstName: students.firstName,
+      studentLastName: students.lastName,
+      admissionNumber: students.admissionNumber,
+      className: students.className,
+      section: students.section,
+    })
     .from(studentFeeDues)
+    .innerJoin(students, eq(studentFeeDues.studentId, students.id))
     .where(where)
     .orderBy(desc(studentFeeDues.dueDate))
     .limit(query.limit)
@@ -74,6 +82,14 @@ export const listFeeDues = asyncHandler(async (req: Request, res: Response) => {
         row.totalAmountPaise,
         row.paidAmountPaise,
       ),
+      student: {
+        id: row.studentId,
+        firstName: row.studentFirstName,
+        lastName: row.studentLastName,
+        admissionNumber: row.admissionNumber,
+        className: row.className,
+        section: row.section,
+      },
     })),
     meta: {
       page: query.page,

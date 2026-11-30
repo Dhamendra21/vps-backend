@@ -11,6 +11,11 @@ const envSchema = z.object({
     .string()
     .min(32, "BETTER_AUTH_SECRET must be at least 32 characters"),
   BETTER_AUTH_URL: z.url().default("http://localhost:3000"),
+  /** When true, POST /api/auth/sign-up/email is allowed (off in production by default). */
+  AUTH_ALLOW_PUBLIC_SIGNUP: z
+    .enum(["true", "false"])
+    .default("false")
+    .transform((v) => v === "true"),
   CORS_ORIGINS: z
     .string()
     .default("http://localhost:5173")
@@ -21,6 +26,17 @@ const envSchema = z.object({
         .filter(Boolean),
     ),
   UPLOAD_DIR: z.string().default("uploads"),
+  MSG91_ENABLED: z
+    .enum(["true", "false"])
+    .default("false")
+    .transform((v) => v === "true"),
+  MSG91_AUTH_KEY: z.string().optional(),
+  MSG91_SENDER_ID: z.string().optional(),
+  MSG91_DEFAULT_COUNTRY_CODE: z.string().default("91"),
+  MSG91_FLOW_ID_DUE_REMINDER: z.string().optional(),
+  MSG91_FLOW_ID_OVERDUE: z.string().optional(),
+  MSG91_FLOW_ID_PAYMENT: z.string().optional(),
+  MSG91_FLOW_ID_CUSTOM: z.string().optional(),
 });
 
 export type Env = z.infer<typeof envSchema>;

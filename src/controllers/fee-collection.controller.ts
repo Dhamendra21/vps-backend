@@ -1,10 +1,9 @@
-import { and, count, desc, eq, gte, lte } from "drizzle-orm";
+import { and, count, desc, eq, getTableColumns, gte, lte } from "drizzle-orm";
 import type { Request, Response } from "express";
 import { db } from "../db/index.js";
 import {
   feeCollectionAllocations,
   feeCollections,
-  feePaymentAlerts,
   feeReceipts,
   studentFeeDues,
 } from "../db/schema/fees.js";
@@ -17,14 +16,16 @@ import { asyncHandler } from "../utils/async-handler.js";
 import { ApiError } from "../utils/api-error.js";
 import { computeDueStatus, outstandingPaise } from "../utils/fees.js";
 import { createDocumentNumber } from "../utils/document-number.js";
+import { createFeePaymentAlert } from "../utils/fee-alert-create.js";
 import { createId } from "../utils/ids.js";
-import { getParamId } from "../utils/request.js";
+import { paiseToInrLabel } from "../utils/msg91.js";
+import { getParamId, getValidatedQuery } from "../utils/request.js";
 
 type AuthUser = { id: string };
 
 export const listFeeCollections = asyncHandler(
   async (req: Request, res: Response) => {
-    const query = req.query as unknown as {
+    const query = getValidatedQuery<{
       page: number;
       limit: number;
       studentId?: string;
@@ -36,7 +37,7 @@ export const listFeeCollections = asyncHandler(
         | "bank_transfer"
         | "upi_offline"
         | "other";
-    };
+    }>(req);
 
     const scopedStudentId = await resolveScopedStudentId(req, query.studentId);
 
@@ -63,8 +64,14 @@ export const listFeeCollections = asyncHandler(
       .where(where);
 
     const rows = await db
-      .select()
+      .select({
+        ...getTableColumns(feeCollections),
+        studentFirstName: students.firstName,
+        studentLastName: students.lastName,
+        admissionNumber: students.admissionNumber,
+      })
       .from(feeCollections)
+      .innerJoin(students, eq(feeCollections.studentId, students.id))
       .where(where)
       .orderBy(desc(feeCollections.collectionDate))
       .limit(query.limit)
@@ -72,7 +79,15 @@ export const listFeeCollections = asyncHandler(
 
     res.json({
       success: true,
-      data: rows,
+      data: rows.map((row) => ({
+        ...row,
+        student: {
+          id: row.studentId,
+          firstName: row.studentFirstName,
+          lastName: row.studentLastName,
+          admissionNumber: row.admissionNumber,
+        },
+      })),
       meta: {
         page: query.page,
         limit: query.limit,
@@ -248,17 +263,16 @@ export const createFeeCollection = asyncHandler(
         issuedByUserId: user.id,
       });
 
-      await tx.insert(feePaymentAlerts).values({
-        id: createId(),
-        studentId: body.studentId,
-        alertType: "payment_received",
-        severity: "info",
-        status: "unread",
-        title: "Fee payment recorded",
-        message: `A fee payment of ${body.amountPaise} paise was recorded. Receipt ${receiptNumber}.`,
-        createdByUserId: user.id,
-      });
     });
+
+  await createFeePaymentAlert({
+    studentId: body.studentId,
+    alertType: "payment_received",
+    severity: "info",
+    title: "Fee payment recorded",
+    message: `A fee payment of ${paiseToInrLabel(body.amountPaise)} was recorded. Receipt ${receiptNumber}.`,
+    createdByUserId: user.id,
+  });
 
     const [collection] = await db
       .select()

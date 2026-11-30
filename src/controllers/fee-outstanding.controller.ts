@@ -2,12 +2,13 @@ import { and, count, eq, ilike, or, sql } from "drizzle-orm";
 import type { Request, Response } from "express";
 import { db } from "../db/index.js";
 import { studentFeeDues } from "../db/schema/fees.js";
-import { students } from "../db/schema/students.js";
+import { studentParents, students } from "../db/schema/students.js";
 import { asyncHandler } from "../utils/async-handler.js";
+import { getValidatedQuery } from "../utils/request.js";
 
 export const listOutstandingStudents = asyncHandler(
   async (req: Request, res: Response) => {
-    const query = req.query as unknown as {
+    const query = getValidatedQuery<{
       page: number;
       limit: number;
       academicYear?: string;
@@ -15,7 +16,7 @@ export const listOutstandingStudents = asyncHandler(
       section?: string;
       search?: string;
       minOutstandingPaise?: number;
-    };
+    }>(req);
 
     const studentFilters = [];
     if (query.className) {
@@ -59,6 +60,24 @@ export const listOutstandingStudents = asyncHandler(
         section: students.section,
         admissionNumber: students.admissionNumber,
         rollNumber: students.rollNumber,
+        contactPhone: sql<string | null>`COALESCE(
+          (SELECT ${studentParents.phone}
+             FROM ${studentParents}
+            WHERE ${studentParents.studentId} = ${students.id}
+              AND ${studentParents.isPrimaryContact} = true
+            ORDER BY ${studentParents.createdAt}
+            LIMIT 1),
+          ${students.phone}
+        )`,
+        contactEmail: sql<string | null>`COALESCE(
+          (SELECT ${studentParents.email}
+             FROM ${studentParents}
+            WHERE ${studentParents.studentId} = ${students.id}
+              AND ${studentParents.isPrimaryContact} = true
+            ORDER BY ${studentParents.createdAt}
+            LIMIT 1),
+          ${students.email}
+        )`,
         outstandingPaise: outstandingExpr,
         openDueCount: sql<number>`COUNT(${studentFeeDues.id})`,
       })
