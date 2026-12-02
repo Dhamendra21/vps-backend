@@ -1,0 +1,1065 @@
+{
+  "academicYears": [
+    {
+      "code": "2025-26",
+      "label": "Academic Year 2025-26",
+      "startsOn": "2025-04-01",
+      "endsOn": "2026-03-31",
+      "isCurrent": false
+    },
+    {
+      "code": "2026-27",
+      "label": "Academic Year 2026-27",
+      "startsOn": "2026-04-01",
+      "endsOn": "2027-03-31",
+      "isCurrent": true
+    }
+  ],
+  "classes": [
+    { "name": "Nursery", "sortOrder": 1, "sections": ["A", "B"] },
+    { "name": "Class 1", "sortOrder": 2, "sections": ["A", "B"] },
+    { "name": "Class 5", "sortOrder": 6, "sections": ["A", "B"] },
+    { "name": "Class 8", "sortOrder": 9, "sections": ["A", "B"] },
+    { "name": "Class 10", "sortOrder": 11, "sections": ["A", "B", "C"] },
+    { "name": "Class 11", "sortOrder": 12, "sections": ["A", "B"] },
+    { "name": "Class 12", "sortOrder": 13, "sections": ["A", "B"] }
+  ],
+  "houses": [
+    { "name": "Red House", "color": "#ef4444" },
+    { "name": "Blue House", "color": "#3b82f6" },
+    { "name": "Green House", "color": "#22c55e" },
+    { "name": "Yellow House", "color": "#eab308" }
+  ],
+  "staffMembers": [
+    {
+      "staffCode": "STF-2026-001",
+      "firstName": "Ananya",
+      "lastName": "Verma",
+      "designation": "Senior Mathematics Teacher",
+      "department": "Mathematics",
+      "employmentType": "permanent",
+      "isTeachingStaff": 1,
+      "dateOfJoining": "2021-06-15",
+      "email": "ananya.verma@school.local",
+      "phone": "+91-9811011001",
+      "gender": "Female",
+      "dateOfBirth": "1988-03-14",
+      "address": "42 Sector 14, Gurugram, Haryana",
+      "qualifications": "M.Sc. Mathematics, B.Ed.",
+      "subjectsTaught": "Mathematics, Applied Math",
+      "baseSalaryPaise": 5500000,
+      "status": "active"
+    },
+    {
+      "staffCode": "STF-2026-002",
+      "firstName": "Rajesh",
+      "lastName": "Kulkarni",
+      "designation": "Physics & Science HOD",
+      "department": "Science",
+      "employmentType": "permanent",
+      "isTeachingStaff": 1,
+      "dateOfJoining": "2019-04-01",
+      "email": "rajesh.kulkarni@school.local",
+      "phone": "+91-9811011002",
+      "gender": "Male",
+      "dateOfBirth": "1983-09-22",
+      "address": "18 Civil Lines, Jaipur, Rajasthan",
+      "qualifications": "M.Sc. Physics, B.Ed.",
+      "subjectsTaught": "Physics, General Science",
+      "baseSalaryPaise": 6200000,
+      "status": "active"
+    },
+    {
+      "staffCode": "STF-2026-003",
+      "firstName": "Meera",
+      "lastName": "Nair",
+      "designation": "Primary English Teacher",
+      "department": "Languages",
+      "employmentType": "permanent",
+      "isTeachingStaff": 1,
+      "dateOfJoining": "2023-07-10",
+      "email": "meera.nair@school.local",
+      "phone": "+91-9811011003",
+      "gender": "Female",
+      "dateOfBirth": "1992-11-05",
+      "address": "7B Vasant Kunj, New Delhi",
+      "qualifications": "M.A. English, B.Ed.",
+      "subjectsTaught": "English Literature, Grammar",
+      "baseSalaryPaise": 4200000,
+      "status": "active"
+    },
+    {
+      "staffCode": "STF-2026-004",
+      "firstName": "Vikram",
+      "lastName": "Singh",
+      "designation": "Computer Science Instructor",
+      "department": "Computer Science",
+      "employmentType": "contract",
+      "isTeachingStaff": 1,
+      "dateOfJoining": "2025-04-05",
+      "email": "vikram.singh@school.local",
+      "phone": "+91-9811011004",
+      "gender": "Male",
+      "dateOfBirth": "1995-01-19",
+      "address": "109 Indiranagar, Lucknow, UP",
+      "qualifications": "B.Tech CSE",
+      "subjectsTaught": "Computer Science, Python",
+      "baseSalaryPaise": 4800000,
+      "status": "active"
+    },
+    {
+      "staffCode": "STF-2026-005",
+      "firstName": "Suresh",
+      "lastName": "Bansal",
+      "designation": "Accounts & Fee Officer",
+      "department": "Administration",
+      "employmentType": "permanent",
+      "isTeachingStaff": 0,
+      "dateOfJoining": "2020-01-20",
+      "email": "suresh.bansal@school.local",
+      "phone": "+91-9811011005",
+      "gender": "Male",
+      "dateOfBirth": "1985-07-08",
+      "address": "25 Model Town, Noida, UP",
+      "qualifications": "M.Com, CA Inter",
+      "subjectsTaught": null,
+      "baseSalaryPaise": 4500000,
+      "status": "active"
+    }
+  ],
+  "sectionStaffAssignments": [
+    {
+      "className": "Class 10",
+      "section": "A",
+      "staffCode": "STF-2026-001",
+      "role": "class_teacher",
+      "subject": "Mathematics"
+    },
+    {
+      "className": "Class 10",
+      "section": "A",
+      "staffCode": "STF-2026-002",
+      "role": "subject_teacher",
+      "subject": "Physics"
+    },
+    {
+      "className": "Class 11",
+      "section": "A",
+      "staffCode": "STF-2026-002",
+      "role": "class_teacher",
+      "subject": "Physics"
+    },
+    {
+      "className": "Class 11",
+      "section": "A",
+      "staffCode": "STF-2026-004",
+      "role": "subject_teacher",
+      "subject": "Computer Science"
+    },
+    {
+      "className": "Class 5",
+      "section": "A",
+      "staffCode": "STF-2026-003",
+      "role": "class_teacher",
+      "subject": "English"
+    },
+    {
+      "className": "Class 8",
+      "section": "A",
+      "staffCode": "STF-2026-004",
+      "role": "class_teacher",
+      "subject": "Computer Science"
+    }
+  ],
+  "staffLedgerEntries": [
+    {
+      "staffCode": "STF-2026-001",
+      "entryDate": "2026-10-01",
+      "entryType": "credit",
+      "category": "opening_balance",
+      "amountPaise": 5500000,
+      "referenceNumber": "LED-2026-001",
+      "description": "October 2026 monthly salary accrual"
+    },
+    {
+      "staffCode": "STF-2026-001",
+      "entryDate": "2026-10-05",
+      "entryType": "debit",
+      "category": "salary_payment",
+      "amountPaise": 5500000,
+      "referenceNumber": "SAL-2026-10-001",
+      "description": "October 2026 salary paid via NEFT"
+    },
+    {
+      "staffCode": "STF-2026-002",
+      "entryDate": "2026-11-01",
+      "entryType": "credit",
+      "category": "bonus",
+      "amountPaise": 500000,
+      "referenceNumber": "BON-2026-002",
+      "description": "Science Exhibition coordination honorarium"
+    },
+    {
+      "staffCode": "STF-2026-004",
+      "entryDate": "2026-11-10",
+      "entryType": "debit",
+      "category": "advance",
+      "amountPaise": 1000000,
+      "referenceNumber": "ADV-2026-004",
+      "description": "Festival salary advance"
+    }
+  ],
+  "feeHeads": [
+    {
+      "code": "TUITION",
+      "name": "Tuition Fee",
+      "description": "Quarterly academic tuition charge",
+      "isActive": 1
+    },
+    {
+      "code": "TRANSPORT",
+      "name": "Transport Fee",
+      "description": "School bus transport charge",
+      "isActive": 1
+    },
+    {
+      "code": "LAB",
+      "name": "Computer & Science Lab Fee",
+      "description": "Laboratory and practical equipment charge",
+      "isActive": 1
+    },
+    {
+      "code": "EXAM",
+      "name": "Annual Examination Fee",
+      "description": "Term and annual assessment fee",
+      "isActive": 1
+    },
+    {
+      "code": "LIBRARY",
+      "name": "Library & Sports Fee",
+      "description": "Library access and sports facilities",
+      "isActive": 1
+    }
+  ],
+  "students": [
+    {
+      "key": "aarav",
+      "firstName": "Aarav",
+      "lastName": "Sharma",
+      "dateOfBirth": "2011-05-14",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "email": "aarav.sharma@student.school.local",
+      "phone": "+91-9820010001",
+      "addressLine1": "14 Green Park Extension",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110016",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 10",
+      "sectionName": "A",
+      "houseName": "Blue House",
+      "stream": null,
+      "rollNumber": "10A-01",
+      "lifecycleStatus": "admitted",
+      "recordStatus": "active",
+      "enrollmentStatus": "enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1001",
+        "inquirerName": "Rohit Sharma",
+        "email": "rohit.sharma@example.com",
+        "phone": "+91-9820010000",
+        "intendedClass": "Class 10",
+        "notes": "Transferred family relocating to Delhi.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1001",
+        "registrationDate": "2026-03-10",
+        "status": "approved",
+        "remarks": "All previous marksheets verified."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1001",
+        "admissionDate": "2026-04-02",
+        "status": "active"
+      },
+      "portalAccount": {
+        "email": "aarav.sharma@student.school.local",
+        "password": "Student@123456",
+        "name": "Aarav Sharma"
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Rohit",
+          "lastName": "Sharma",
+          "email": "rohit.sharma@example.com",
+          "phone": "+91-9820010000",
+          "occupation": "Software Architect",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Priya",
+          "lastName": "Sharma",
+          "email": "priya.sharma@example.com",
+          "phone": "+91-9820010002",
+          "occupation": "Interior Designer",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "diya",
+      "firstName": "Diya",
+      "lastName": "Patel",
+      "dateOfBirth": "2011-08-23",
+      "gender": "Female",
+      "bloodGroup": "O+",
+      "email": "diya.patel@student.school.local",
+      "phone": "+91-9820020001",
+      "addressLine1": "88 Saket Block J",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110017",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 10",
+      "sectionName": "A",
+      "houseName": "Red House",
+      "stream": null,
+      "rollNumber": "10A-02",
+      "lifecycleStatus": "admitted",
+      "recordStatus": "active",
+      "enrollmentStatus": "enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1002",
+        "inquirerName": "Nilesh Patel",
+        "email": "nilesh.patel@example.com",
+        "phone": "+91-9820020000",
+        "intendedClass": "Class 10",
+        "notes": "Interested in Olympiad coaching.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1002",
+        "registrationDate": "2026-03-12",
+        "status": "approved",
+        "remarks": "Scholarship test cleared."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1002",
+        "admissionDate": "2026-04-03",
+        "status": "active"
+      },
+      "portalAccount": {
+        "email": "diya.patel@student.school.local",
+        "password": "Student@123456",
+        "name": "Diya Patel"
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Nilesh",
+          "lastName": "Patel",
+          "email": "nilesh.patel@example.com",
+          "phone": "+91-9820020000",
+          "occupation": "Business Owner",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Kavita",
+          "lastName": "Patel",
+          "email": "kavita.patel@example.com",
+          "phone": "+91-9820020002",
+          "occupation": "Chartered Accountant",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "kabir",
+      "firstName": "Kabir",
+      "lastName": "Malhotra",
+      "dateOfBirth": "2010-02-11",
+      "gender": "Male",
+      "bloodGroup": "A+",
+      "email": "kabir.malhotra@example.com",
+      "phone": "+91-9820030001",
+      "addressLine1": "204 Defence Colony",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110024",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 11",
+      "sectionName": "A",
+      "houseName": "Green House",
+      "stream": "Science",
+      "rollNumber": "11A-01",
+      "lifecycleStatus": "admitted",
+      "recordStatus": "active",
+      "enrollmentStatus": "enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1003",
+        "inquirerName": "Sanjay Malhotra",
+        "email": "sanjay.malhotra@example.com",
+        "phone": "+91-9820030000",
+        "intendedClass": "Class 11",
+        "intendedStream": "Science",
+        "notes": "Opted for PCM + Computer Science.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1003",
+        "registrationDate": "2026-03-18",
+        "status": "approved",
+        "remarks": "Board pre-results reviewed."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1003",
+        "admissionDate": "2026-04-05",
+        "status": "active"
+      },
+      "bifurcations": [
+        {
+          "fromClass": "Class 10",
+          "fromSection": "A",
+          "fromStream": null,
+          "toClass": "Class 11",
+          "toSection": "A",
+          "toStream": "Science",
+          "effectiveDate": "2026-04-05",
+          "reason": "Stream allocation after Class 10 promotion"
+        }
+      ],
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Sanjay",
+          "lastName": "Malhotra",
+          "email": "sanjay.malhotra@example.com",
+          "phone": "+91-9820030000",
+          "occupation": "Civil Engineer",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Neha",
+          "lastName": "Malhotra",
+          "email": "neha.malhotra@example.com",
+          "phone": "+91-9820030002",
+          "occupation": "Professor",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "anika",
+      "firstName": "Anika",
+      "lastName": "Reddy",
+      "dateOfBirth": "2009-11-19",
+      "gender": "Female",
+      "bloodGroup": "AB+",
+      "email": "anika.reddy@example.com",
+      "phone": "+91-9820040001",
+      "addressLine1": "51 Hauz Khas Enclave",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110016",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 12",
+      "sectionName": "A",
+      "houseName": "Yellow House",
+      "stream": "Commerce",
+      "rollNumber": "12A-01",
+      "lifecycleStatus": "admitted",
+      "recordStatus": "active",
+      "enrollmentStatus": "enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1004",
+        "inquirerName": "Srinivas Reddy",
+        "email": "srinivas.reddy@example.com",
+        "phone": "+91-9820040000",
+        "intendedClass": "Class 12",
+        "intendedStream": "Commerce",
+        "notes": "Continuing Commerce with Mathematics.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1004",
+        "registrationDate": "2026-03-20",
+        "status": "approved",
+        "remarks": "Class 11 annual report card attached."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1004",
+        "admissionDate": "2026-04-06",
+        "status": "active"
+      },
+      "bifurcations": [
+        {
+          "fromClass": "Class 11",
+          "fromSection": "A",
+          "fromStream": "Commerce",
+          "toClass": "Class 12",
+          "toSection": "A",
+          "toStream": "Commerce",
+          "effectiveDate": "2026-04-06",
+          "reason": "Annual promotion to Class 12 Commerce"
+        }
+      ],
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Srinivas",
+          "lastName": "Reddy",
+          "email": "srinivas.reddy@example.com",
+          "phone": "+91-9820040000",
+          "occupation": "Bank Manager",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Lakshmi",
+          "lastName": "Reddy",
+          "email": "lakshmi.reddy@example.com",
+          "phone": "+91-9820040002",
+          "occupation": "Homemaker",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "vivaan",
+      "firstName": "Vivaan",
+      "lastName": "Gupta",
+      "dateOfBirth": "2016-01-30",
+      "gender": "Male",
+      "bloodGroup": "B-",
+      "email": "vivaan.gupta@example.com",
+      "phone": "+91-9820050001",
+      "addressLine1": "12 Panchsheel Park",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110017",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 5",
+      "sectionName": "A",
+      "houseName": "Blue House",
+      "stream": null,
+      "rollNumber": "5A-01",
+      "lifecycleStatus": "admitted",
+      "recordStatus": "active",
+      "enrollmentStatus": "enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1005",
+        "inquirerName": "Deepak Gupta",
+        "email": "deepak.gupta@example.com",
+        "phone": "+91-9820050000",
+        "intendedClass": "Class 5",
+        "notes": "Requires school bus route #4.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1005",
+        "registrationDate": "2026-03-22",
+        "status": "approved",
+        "remarks": "Birth certificate verified."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1005",
+        "admissionDate": "2026-04-08",
+        "status": "active"
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Deepak",
+          "lastName": "Gupta",
+          "email": "deepak.gupta@example.com",
+          "phone": "+91-9820050000",
+          "occupation": "Doctor",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Ritu",
+          "lastName": "Gupta",
+          "email": "ritu.gupta@example.com",
+          "phone": "+91-9820050002",
+          "occupation": "Pharmacist",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "ishaan",
+      "firstName": "Ishaan",
+      "lastName": "Joshi",
+      "dateOfBirth": "2013-07-04",
+      "gender": "Male",
+      "bloodGroup": "O-",
+      "email": "ishaan.joshi@example.com",
+      "phone": "+91-9820060001",
+      "addressLine1": "77 Mayur Vihar Phase 1",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110091",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 8",
+      "sectionName": "A",
+      "houseName": "Green House",
+      "stream": null,
+      "rollNumber": "8A-01",
+      "lifecycleStatus": "admitted",
+      "recordStatus": "active",
+      "enrollmentStatus": "enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1006",
+        "inquirerName": "Harish Joshi",
+        "email": "harish.joshi@example.com",
+        "phone": "+91-9820060000",
+        "intendedClass": "Class 8",
+        "notes": "Transfer from Kendriya Vidyalaya.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1006",
+        "registrationDate": "2026-03-25",
+        "status": "approved",
+        "remarks": "Previous TC submitted."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1006",
+        "admissionDate": "2026-04-10",
+        "status": "active"
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Harish",
+          "lastName": "Joshi",
+          "email": "harish.joshi@example.com",
+          "phone": "+91-9820060000",
+          "occupation": "Government Officer",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Sunita",
+          "lastName": "Joshi",
+          "email": "sunita.joshi@example.com",
+          "phone": "+91-9820060002",
+          "occupation": "Teacher",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "sara",
+      "firstName": "Sara",
+      "lastName": "Khan",
+      "dateOfBirth": "2011-09-12",
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "email": "sara.khan@example.com",
+      "phone": "+91-9820070001",
+      "addressLine1": "33 Lajpat Nagar II",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110024",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 10",
+      "sectionName": "B",
+      "houseName": "Red House",
+      "stream": null,
+      "rollNumber": "10B-03",
+      "lifecycleStatus": "transferred",
+      "recordStatus": "inactive",
+      "enrollmentStatus": "transferred",
+      "departedAt": "2026-09-15",
+      "departureReason": "Family relocated to Bengaluru",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1007",
+        "inquirerName": "Imran Khan",
+        "email": "imran.khan@example.com",
+        "phone": "+91-9820070000",
+        "intendedClass": "Class 10",
+        "notes": "Mid-year transfer candidate.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1007",
+        "registrationDate": "2026-03-08",
+        "status": "approved",
+        "remarks": "Approved."
+      },
+      "admission": {
+        "admissionNumber": "ADM-2026-1007",
+        "admissionDate": "2026-04-01",
+        "status": "completed"
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Imran",
+          "lastName": "Khan",
+          "email": "imran.khan@example.com",
+          "phone": "+91-9820070000",
+          "occupation": "Product Manager",
+          "isPrimaryContact": true
+        },
+        {
+          "relationship": "mother",
+          "firstName": "Farah",
+          "lastName": "Khan",
+          "email": "farah.khan@example.com",
+          "phone": "+91-9820070002",
+          "occupation": "Graphic Designer",
+          "isPrimaryContact": false
+        }
+      ]
+    },
+    {
+      "key": "rohan",
+      "firstName": "Rohan",
+      "lastName": "Das",
+      "dateOfBirth": "2013-04-08",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "email": "rohan.das@example.com",
+      "phone": "+91-9820080001",
+      "addressLine1": "9 Chittaranjan Park",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110019",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 8",
+      "sectionName": "B",
+      "houseName": "Yellow House",
+      "stream": null,
+      "rollNumber": null,
+      "lifecycleStatus": "registered",
+      "recordStatus": "active",
+      "enrollmentStatus": "not_enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1008",
+        "inquirerName": "Subhash Das",
+        "email": "subhash.das@example.com",
+        "phone": "+91-9820080000",
+        "intendedClass": "Class 8",
+        "notes": "Waiting for admission fee confirmation.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1008",
+        "registrationDate": "2026-11-12",
+        "status": "approved",
+        "remarks": "Ready for admission."
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Subhash",
+          "lastName": "Das",
+          "email": "subhash.das@example.com",
+          "phone": "+91-9820080000",
+          "occupation": "Journalist",
+          "isPrimaryContact": true
+        }
+      ]
+    },
+    {
+      "key": "mya",
+      "firstName": "Myra",
+      "lastName": "Kapoor",
+      "dateOfBirth": "2020-06-18",
+      "gender": "Female",
+      "bloodGroup": "O+",
+      "email": "myra.kapoor@example.com",
+      "phone": "+91-9820090001",
+      "addressLine1": "64 Greater Kailash I",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110048",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Class 1",
+      "sectionName": "A",
+      "houseName": null,
+      "stream": null,
+      "rollNumber": null,
+      "lifecycleStatus": "registered",
+      "recordStatus": "active",
+      "enrollmentStatus": "not_enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1009",
+        "inquirerName": "Arjun Kapoor",
+        "email": "arjun.kapoor@example.com",
+        "phone": "+91-9820090000",
+        "intendedClass": "Class 1",
+        "notes": "Submitted registration form.",
+        "status": "converted"
+      },
+      "registration": {
+        "registrationNumber": "REG-2026-1009",
+        "registrationDate": "2026-11-20",
+        "status": "pending",
+        "remarks": "Awaiting document verification."
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Arjun",
+          "lastName": "Kapoor",
+          "email": "arjun.kapoor@example.com",
+          "phone": "+91-9820090000",
+          "occupation": "Architect",
+          "isPrimaryContact": true
+        }
+      ]
+    },
+    {
+      "key": "zoya",
+      "firstName": "Zoya",
+      "lastName": "Siddiqui",
+      "dateOfBirth": "2022-03-02",
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "email": "zoya.siddiqui@example.com",
+      "phone": "+91-9820100001",
+      "addressLine1": "19 Jamia Nagar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "postalCode": "110025",
+      "country": "India",
+      "academicYearCode": "2026-27",
+      "className": "Nursery",
+      "sectionName": "A",
+      "houseName": null,
+      "stream": null,
+      "rollNumber": null,
+      "lifecycleStatus": "inquiry",
+      "recordStatus": "active",
+      "enrollmentStatus": "not_enrolled",
+      "inquiry": {
+        "inquiryNumber": "INQ-2026-1010",
+        "inquirerName": "Tariq Siddiqui",
+        "email": "tariq.siddiqui@example.com",
+        "phone": "+91-9820100000",
+        "intendedClass": "Nursery",
+        "notes": "Visited campus on 2026-11-28, requested fee brochure.",
+        "status": "open"
+      },
+      "parents": [
+        {
+          "relationship": "father",
+          "firstName": "Tariq",
+          "lastName": "Siddiqui",
+          "email": "tariq.siddiqui@example.com",
+          "phone": "+91-9820100000",
+          "occupation": "Consultant",
+          "isPrimaryContact": true
+        }
+      ]
+    }
+  ],
+  "feeDues": [
+    {
+      "dueNumber": "DUE-2026-1001",
+      "studentKey": "aarav",
+      "academicYear": "2026-27",
+      "term": "Term 1 (Apr-Jun 2026)",
+      "dueDate": "2026-04-15",
+      "status": "paid",
+      "totalAmountPaise": 1950000,
+      "paidAmountPaise": 1950000,
+      "notes": "Term 1 fee settled in full",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 10 Tuition Fee (Q1)", "amountPaise": 1500000 },
+        { "feeHeadCode": "LAB", "label": "Science & Computer Lab Fee", "amountPaise": 250000 },
+        { "feeHeadCode": "LIBRARY", "label": "Library & Sports Fee", "amountPaise": 200000 }
+      ]
+    },
+    {
+      "dueNumber": "DUE-2026-1002",
+      "studentKey": "aarav",
+      "academicYear": "2026-27",
+      "term": "Term 2 (Jul-Sep 2026)",
+      "dueDate": "2026-07-15",
+      "status": "partial",
+      "totalAmountPaise": 1750000,
+      "paidAmountPaise": 1000000,
+      "notes": "Partial installment received",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 10 Tuition Fee (Q2)", "amountPaise": 1500000 },
+        { "feeHeadCode": "EXAM", "label": "Half-Yearly Exam Fee", "amountPaise": 250000 }
+      ]
+    },
+    {
+      "dueNumber": "DUE-2026-1003",
+      "studentKey": "aarav",
+      "academicYear": "2026-27",
+      "term": "Term 3 (Oct-Dec 2026)",
+      "dueDate": "2026-12-20",
+      "status": "pending",
+      "totalAmountPaise": 1500000,
+      "paidAmountPaise": 0,
+      "notes": "Term 3 tuition fee",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 10 Tuition Fee (Q3)", "amountPaise": 1500000 }
+      ]
+    },
+    {
+      "dueNumber": "DUE-2026-1004",
+      "studentKey": "diya",
+      "academicYear": "2026-27",
+      "term": "Term 1 (Apr-Jun 2026)",
+      "dueDate": "2026-04-15",
+      "status": "paid",
+      "totalAmountPaise": 1750000,
+      "paidAmountPaise": 1750000,
+      "notes": "Paid via bank transfer",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 10 Tuition Fee (Q1)", "amountPaise": 1500000 },
+        { "feeHeadCode": "LAB", "label": "Science Lab Fee", "amountPaise": 250000 }
+      ]
+    },
+    {
+      "dueNumber": "DUE-2026-1005",
+      "studentKey": "kabir",
+      "academicYear": "2026-27",
+      "term": "Term 2 (Jul-Sep 2026)",
+      "dueDate": "2026-10-15",
+      "status": "overdue",
+      "totalAmountPaise": 2250000,
+      "paidAmountPaise": 0,
+      "notes": "Overdue Science stream quarterly fee",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 11 Science Tuition (Q2)", "amountPaise": 1800000 },
+        { "feeHeadCode": "LAB", "label": "Physics/Chem/CS Lab Fee", "amountPaise": 450000 }
+      ]
+    },
+    {
+      "dueNumber": "DUE-2026-1006",
+      "studentKey": "vivaan",
+      "academicYear": "2026-27",
+      "term": "Term 2 (Jul-Sep 2026)",
+      "dueDate": "2026-11-15",
+      "status": "overdue",
+      "totalAmountPaise": 1550000,
+      "paidAmountPaise": 0,
+      "notes": "Includes bus transport route #4",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 5 Tuition Fee (Q2)", "amountPaise": 1150000 },
+        { "feeHeadCode": "TRANSPORT", "label": "School Bus Route #4", "amountPaise": 400000 }
+      ]
+    },
+    {
+      "dueNumber": "DUE-2026-1007",
+      "studentKey": "anika",
+      "academicYear": "2026-27",
+      "term": "Term 1 (Apr-Jun 2026)",
+      "dueDate": "2026-04-15",
+      "status": "waived",
+      "totalAmountPaise": 1800000,
+      "paidAmountPaise": 0,
+      "notes": "100% merit scholarship waiver approved by Principal",
+      "items": [
+        { "feeHeadCode": "TUITION", "label": "Class 12 Commerce Tuition (Q1)", "amountPaise": 1800000 }
+      ]
+    }
+  ],
+  "feeCollections": [
+    {
+      "collectionNumber": "COL-2026-1001",
+      "receiptNumber": "RCP-2026-1001",
+      "studentKey": "aarav",
+      "collectionDate": "2026-04-10",
+      "amountPaise": 1950000,
+      "paymentMode": "upi_offline",
+      "referenceNumber": "UPI-4102938471",
+      "remarks": "Full payment for Term 1",
+      "allocations": [
+        { "dueNumber": "DUE-2026-1001", "amountPaise": 1950000 }
+      ]
+    },
+    {
+      "collectionNumber": "COL-2026-1002",
+      "receiptNumber": "RCP-2026-1002",
+      "studentKey": "aarav",
+      "collectionDate": "2026-07-12",
+      "amountPaise": 1000000,
+      "paymentMode": "cheque",
+      "referenceNumber": "CHQ-883412",
+      "remarks": "First installment for Term 2",
+      "allocations": [
+        { "dueNumber": "DUE-2026-1002", "amountPaise": 1000000 }
+      ]
+    },
+    {
+      "collectionNumber": "COL-2026-1003",
+      "receiptNumber": "RCP-2026-1003",
+      "studentKey": "diya",
+      "collectionDate": "2026-04-12",
+      "amountPaise": 1750000,
+      "paymentMode": "bank_transfer",
+      "referenceNumber": "NEFT-202604120091",
+      "remarks": "Term 1 fees received via NEFT",
+      "allocations": [
+        { "dueNumber": "DUE-2026-1004", "amountPaise": 1750000 }
+      ]
+    }
+  ],
+  "feePaymentAlerts": [
+    {
+      "studentKey": "kabir",
+      "dueNumber": "DUE-2026-1005",
+      "alertType": "overdue",
+      "severity": "critical",
+      "status": "unread",
+      "title": "Overdue Fee Reminder — Term 2",
+      "message": "Your Term 2 Science fee of ₹22,500 (DUE-2026-1005) was due on 2026-10-15. Please clear it at the earliest.",
+      "scheduledFor": "2026-11-01"
+    },
+    {
+      "studentKey": "vivaan",
+      "dueNumber": "DUE-2026-1006",
+      "alertType": "overdue",
+      "severity": "warning",
+      "status": "unread",
+      "title": "Pending Tuition & Transport Fee",
+      "message": "Term 2 fee of ₹15,500 (DUE-2026-1006) is overdue since 2026-11-15.",
+      "scheduledFor": "2026-11-20"
+    },
+    {
+      "studentKey": "aarav",
+      "dueNumber": "DUE-2026-1003",
+      "alertType": "due_reminder",
+      "severity": "info",
+      "status": "unread",
+      "title": "Upcoming Term 3 Tuition Fee",
+      "message": "Term 3 tuition fee of ₹15,000 (DUE-2026-1003) is due on 2026-12-20.",
+      "scheduledFor": "2026-12-05"
+    },
+    {
+      "studentKey": "diya",
+      "dueNumber": "DUE-2026-1004",
+      "alertType": "payment_received",
+      "severity": "info",
+      "status": "read",
+      "title": "Fee Payment Received",
+      "message": "Received ₹17,500 via bank transfer. Receipt RCP-2026-1003 generated.",
+      "scheduledFor": "2026-04-12"
+    }
+  ]
+}
